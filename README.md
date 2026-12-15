@@ -1,5 +1,7 @@
 **Note:** ABA's GitHub page was suspended for a while. It's back now, but it will take a few days to bring everything here up to date. The latest version is always at [abetterantivirus.com](https://abetterantivirus.com).
 
+**[Bahasa Indonesia](README.id.md) / [English](README.md)**
+
 <div align="center">
 
 # A Better Antivirus
